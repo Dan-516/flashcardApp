@@ -47,9 +47,9 @@ const LoginPage = () => {
                     <span className="password-toggle" onClick={togglePass}>
                         {
                             showPassword ? (
-                                <i class="fa-solid fa-eye"></i>
+                                <i className="fa-solid fa-eye"></i>
                             ) : (
-                                <i class="fa-solid fa-eye-slash"></i>
+                                <i className="fa-solid fa-eye-slash"></i>
                             )
                         }
                     </span>
